@@ -1,0 +1,12 @@
+name: Social
+version: '1.0.0'
+main: dev.social.SocialPlugin
+api-version: '26.3'
+softdepend: [Authenticator, Skin]
+description: Custom chat format, random/hex colors, nicknames, nametags, and Discord links
+author: Social
+
+permissions:
+  social.use:
+    description: Allows using /social color, nick, and discord
+    default: true

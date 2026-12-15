@@ -1,0 +1,11 @@
+name: Authenticator
+version: '1.0.0'
+main: dev.authenticator.AuthenticatorPlugin
+api-version: '26.3'
+description: Zero-leak isolated authentication plugin for Paper
+author: Authenticator
+
+permissions:
+  authenticator.admin:
+    description: Administrative /auth subcommands
+    default: op

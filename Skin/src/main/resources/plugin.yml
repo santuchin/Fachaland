@@ -1,0 +1,15 @@
+name: Skin
+version: '1.0.0'
+main: dev.skin.SkinPlugin
+api-version: '26.3'
+softdepend: [Authenticator]
+description: Offline-mode Mojang & URL skin + TAB head restorer for Paper
+author: Skin
+
+permissions:
+  skin.use:
+    description: Allows changing your own skin via /skin
+    default: true
+  skin.admin:
+    description: Allows changing other players' skins via /skin
+    default: op

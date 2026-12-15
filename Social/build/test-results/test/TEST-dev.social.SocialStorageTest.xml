@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.social.SocialStorageTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-10T18:11:30.954Z" hostname="SASA-THINKPAD" time="0.1">
+  <properties/>
+  <testcase name="assignsRandomColorAndPersistsProfiles()" classname="dev.social.SocialStorageTest" time="0.092"/>
+  <testcase name="parsesOnlyRgbHexColors()" classname="dev.social.SocialStorageTest" time="0.003"/>
+  <testcase name="validatesNicknamesAndDiscordInputs()" classname="dev.social.SocialStorageTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

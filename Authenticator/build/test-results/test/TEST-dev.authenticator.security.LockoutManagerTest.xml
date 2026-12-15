@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.authenticator.security.LockoutManagerTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-10T17:47:43.418Z" hostname="SASA-THINKPAD" time="0.16">
+  <properties/>
+  <testcase name="triggersProgressiveTiersAndClearsOnReset()" classname="dev.authenticator.security.LockoutManagerTest" time="0.142"/>
+  <testcase name="decaysStaleFailures()" classname="dev.authenticator.security.LockoutManagerTest" time="0.017"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

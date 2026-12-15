@@ -1,0 +1,9 @@
+language:
+  default: "en"
+  per-player: true
+
+cache-minutes: 60
+negative-cache-minutes: 10
+request-timeout-ms: 5000
+mineskin-api-key: ""
+fallback-skin: ""

@@ -1,0 +1,48 @@
+package dev.authenticator.storage;
+
+import java.util.UUID;
+
+public record PlayerSnapshot(
+        UUID uuid,
+        boolean cleanQuit,
+        String worldName,
+        double x,
+        double y,
+        double z,
+        float yaw,
+        float pitch,
+        String gamemode,
+        byte[] inventoryBytes,
+        int heldSlot,
+        double health,
+        double absorption,
+        int foodLevel,
+        float saturation,
+        float exhaustion,
+        int expLevel,
+        float expProgress,
+        int totalExp,
+        byte[] potionEffectsBytes,
+        double velX,
+        double velY,
+        double velZ,
+        float fallDistance,
+        boolean gliding,
+        boolean swimming,
+        boolean sprinting,
+        boolean flying,
+        boolean allowFlight,
+        int fireTicks,
+        int freezeTicks,
+        int remainingAir,
+        int maxAir,
+        VehicleMode vehicleMode,
+        byte[] vehicleBytes,
+        String vehicleUuid,
+        String vehicleWorld,
+        Double vehicleX,
+        Double vehicleY,
+        Double vehicleZ,
+        long savedAt
+) {
+}

@@ -1,0 +1,6 @@
+name: NoChatReports
+version: '1.0.0'
+main: dev.nochatreports.NoChatReportsPlugin
+api-version: '26.3'
+description: Disables chat reporting signatures and unverified chat warnings on Paper 26.3
+author: NoChatReports

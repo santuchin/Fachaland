@@ -1,0 +1,5 @@
+language:
+  default: "en"
+  per-player: true
+
+limbo-world-name: "authenticator_limbo"
